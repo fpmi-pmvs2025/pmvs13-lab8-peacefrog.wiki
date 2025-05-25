@@ -19,7 +19,7 @@ Guess the Car Brand is an Android game where players identify car brands from th
 - Limitations
 - Technical requirements
 
-### [Database Schema](Database-Schema.md) (in development)
+### [Database Schema](Database-Schema.md)
 - Database structure
 - SQL schema
 
