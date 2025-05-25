@@ -14,7 +14,7 @@ Guess the Car Brand is an Android game where players identify car brands from th
 - File structure
 - Main components
 
-### [Additional Specifications](Additional-Specifications.md) (in development)
+### [Additional Specifications](Additional-Specifications.md) 
 - Security requirements
 - Limitations
 - Technical requirements
