@@ -1,7 +1,7 @@
 # Guess the Car Brand Game
 
 ## Overview
-Guess the Car Brand is an Android game where players identify car brands from their logos. The project is developed as a learning application to demonstrate basic Android development skills.
+Guess the Car Brand is an Android game where players identify car brands from their logos. 
 
 ## Documentation Sections
 
