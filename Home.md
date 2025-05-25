@@ -5,25 +5,25 @@ Guess the Car Brand is an Android game where players identify car brands from th
 
 ## Documentation Sections
 
-### [Functional Requirements](in development)
+### Functional Requirements(in development)
 - Core game features
 - Use Case diagram
 - Usage scenarios
 
-### [Application Structure](in development)
+### Application Structure(in development)
 - File structure
 - Main components
 
-### [Additional Specifications](in development)
+### Additional Specifications(in development)
 - Security requirements
 - Limitations
 - Technical requirements
 
-### [Database Schema](in development)
+### Database Schema(in development)
 - Database structure
 - SQL schema
 
-### [Project Presentation](in development)
+### Project Presentation(in development)
 - Development team
 - Task distribution
 - Development process
