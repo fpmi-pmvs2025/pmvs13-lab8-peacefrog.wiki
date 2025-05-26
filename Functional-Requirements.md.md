@@ -30,8 +30,8 @@
 - Save and retrieve high scores
 - Work offline without internet
 
-## Use Case Diagram (in development) 
-
+## Use Case Diagram 
+![](https://www.plantuml.com/plantuml/png/TPBTJjj048Nlzob6kOUg149KeGW8Kbk9LaWflHzsfuxb_K4pkrXMrNUlrruQ6zBBiz_ncP_njKJac9nLqjJ-6HaTe8w1Tx6p1DYI14SJc8Gq2i5l1G1mYxgfE2Hlji46XlkwsiTRcsYaWGtnIEwGct_WXZcqnzvpvQDV_L4ACuH78GOKM3nOx8WNvNdNIIGtWC_egEY5KamwegyizI2H2FpO4soH8TiMPOpNeHQxl0tuJct1AF2u_JZt_Anxd1E-EgnUFMTpppTi28PwXI-FPEnqO2hy_0WV1lbIImpS5Tl5tBRTasxWnajBN1ohkUC-e1cQlSE8nNBvPcPyeR7M0uUA3pslyzQ7VP-SRF8Ufk9iAfPJSJuL5qgDfoXwDPUNSxbMgYy3fwS3WqzmTLLxRPEXpQOdoq9MxyYgaFKRedo819p_IWY_oYt7FmSqUf3XtWYUMgZGKK-nrxw3MFUAl86Sy3vdUSXns900GfNFdGEUGeeGzmGQ6PuOlVdWWY7xlxXojRA95xIrmKYI8mwXta1w7jz51vxqTatU96V_0W00)
 
 ## Usage Scenarios
 
